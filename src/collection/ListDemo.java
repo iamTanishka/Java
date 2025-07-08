@@ -30,5 +30,12 @@ public class ListDemo {
         while(itr.hasNext()){
             System.out.println(itr.next());
         }
+        System.out.println(list);
+        list.remove(4);
+        //help with data manipulation as well
+        list.set(2,"tany");
+        System.out.println(list);
+        //linear(sequential) data structure, time consuming-bcz memory address isnot known, memory location not continuous,
+        //insert,delete,update using arraylist and linked list
     }
 }

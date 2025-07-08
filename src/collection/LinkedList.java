@@ -1,5 +1,5 @@
 package collection;
-
+//memory efficiency
 public class LinkedList {
     Node head;
     private int size;
