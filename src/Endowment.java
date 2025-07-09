@@ -75,23 +75,6 @@ class EducationalEndowment extends Endowment{
         }
 
     }
-    public static void main(String[] args) {
-        Scanner sc=new Scanner(System.in);
-        System.out.println("enter the endowment Id");
-        String endowmentId=sc.next();
-        System.out.println("enter the holder name");
-        String holderName= sc.next();
-        System.out.println("Enter Endowment Type");
-        String endowmentType= sc.next();
-        System.out.println("Enter Registration Date");
-        String registrationDate= sc.next();
-        System.out.println("Enter Educational Institution");
-        String educationalInstitution= sc.next();
-        System.out.println("Enter Educational Division");
-        String educationalDivision= sc.next();
-        EducationalEndowment ob=new EducationalEndowment(endowmentId,holderName,endowmentType,registrationDate,educationalInstitution,educationalDivision);
-        System.out.println("Calculated Endowment Amount: ₹" + ob.calculateEndowment());
-    }
 }
 class HealthEndowment extends Endowment{
     private String healthCareCenter;
@@ -128,6 +111,8 @@ class HealthEndowment extends Endowment{
             return 10000;
         }
     }
+}
+class userInterface{
     public static void main(String[] args) {
         Scanner sc=new Scanner(System.in);
         System.out.println("enter the endowment Id");
@@ -136,13 +121,30 @@ class HealthEndowment extends Endowment{
         String holderName= sc.next();
         System.out.println("Enter Endowment Type");
         String endowmentType= sc.next();
-        System.out.println("Enter Registration Date");
-        String registrationDate= sc.next();
-        System.out.println("Enter Health Care Center");
-        String healthCareCenter= sc.next();
-        System.out.println("Enter Holder Age");
-        int holderAge= sc.nextInt();
-        HealthEndowment ob=new HealthEndowment(endowmentId,holderName,endowmentType,registrationDate,healthCareCenter,holderAge);
-        System.out.println("Calculated Endowment Amount: ₹" + ob.calculateEndowment());
+        if(endowmentType.equalsIgnoreCase("health")) {
+            System.out.println("Enter Registration Date");
+            String registrationDate = sc.next();
+            System.out.println("Enter Health Care Center");
+            String healthCareCenter = sc.next();
+            System.out.println("Enter Holder Age");
+            int holderAge = sc.nextInt();
+            HealthEndowment ob=new HealthEndowment(endowmentId,holderName,endowmentType,registrationDate,healthCareCenter,holderAge);
+            System.out.println("Calculated Endowment Amount: ₹" + ob.calculateEndowment());
+            ob.calculateEndowment();
+        }
+        else if(endowmentType.equalsIgnoreCase(("education"))) {
+            System.out.println("Enter Registration Date");
+            String registrationDate = sc.next();
+            System.out.println("Enter Educational Institution");
+            String educationalInstitution = sc.next();
+            System.out.println("Enter Educational Division");
+            String educationalDivision = sc.next();
+            EducationalEndowment ob2 = new EducationalEndowment(endowmentId, holderName, endowmentType, registrationDate, educationalInstitution, educationalDivision);
+            System.out.println("Calculated Endowment Amount: ₹" + ob2.calculateEndowment());
+            ob2.calculateEndowment();
+        }
+        else{
+            System.out.println("invalid endownment");
+        }
     }
 }
