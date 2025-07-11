@@ -1,7 +1,9 @@
+package collection;
+
 import java.util.Vector;
 //can create copy also,capacity find, clear list, contains-element and contains all-sublist,
-// copy all add two lists, fistelement,for each loop, index find,
-// remonve if-at particular condition, retainAll-delete at all except some element,
+// copy all add two lists, fist element,for each loop, index find,
+// remove if-at particular condition, retainAll-delete at all except some element,
 public class VectorDemo {
     public static void main(String[] args) {
         Vector<Integer> list=new Vector<>(4);
