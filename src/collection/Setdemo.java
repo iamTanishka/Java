@@ -4,7 +4,7 @@ import java.util.*;
 
 //data is in constant but not in order
 // in set we don't know the insertion order
-// user ne input diya usi order order m store ho gya(input of data in same order)
+// user ne input diya usi order m store ho gya(input of data in same order)
 // iteration is getting back the data for output
 public class Setdemo {
     public static void main(String[] args) {
