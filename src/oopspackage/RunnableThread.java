@@ -25,5 +25,12 @@ public class RunnableThread implements Runnable {
             }
         };
         ob2.start();
+        while(ob2.isAlive()){
+            System.out.println("2nd task");
+        }
+        ob2.interrupt();
+        RunnableThread ob3=new RunnableThread();
+        ob3.run();
+        System.out.println(ob2.threadId());
     }
 }
