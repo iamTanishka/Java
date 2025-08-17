@@ -1,7 +1,6 @@
 import java.util.ArrayList;
-import java.util.List;
 
-class Name {
+class SpiralList {
     static ArrayList<Integer> spirallyTraverse(int[][] mat) {
         int m = mat.length;
         int n = mat[0].length;
