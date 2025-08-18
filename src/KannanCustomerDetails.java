@@ -62,8 +62,11 @@ public class KannanCustomerDetails implements BonusPoints, DoorDelivery{
         else if(distance>=15 && distance<25){
             return 5*distance;
         }
-        else{
+        else if(distance<15 && distance>0){
             return 2*distance;
+        }
+        else{
+            return 0;
         }
     }
 }
