@@ -1,3 +1,5 @@
+package homework;
+
 //three types- local,instance,static
 public class Veriables {
     int age=10;

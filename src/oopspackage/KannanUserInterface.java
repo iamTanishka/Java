@@ -1,3 +1,5 @@
+package oopspackage;
+
 import java.util.Scanner;
 public class KannanUserInterface {
     public static void main(String[] args) {

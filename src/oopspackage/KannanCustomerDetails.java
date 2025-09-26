@@ -1,3 +1,5 @@
+package oopspackage;
+
 interface BonusPoints{
     double calculateBonusPoints();
 }

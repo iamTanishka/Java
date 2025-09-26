@@ -1,3 +1,5 @@
+package oopspackage;
+
 public enum EnumDemo {
     basic,intermediate,expert;
     public static void main(String [] args){
